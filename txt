@@ -1,0 +1,151 @@
+Privacy Policy for WordSnake
+
+Last Updated: June 26, 2026
+
+Introduction
+
+Welcome to WordSnake ("the Game", "we", "our", or "us").
+
+Your privacy is important to us. This Privacy Policy explains how WordSnake collects, uses, and protects your information when you play our mobile game.
+
+By using WordSnake, you agree to the practices described in this Privacy Policy.
+
+Information We Collect
+
+Depending on how you use the game, we may collect the following information.
+
+Information You Provide
+
+WordSnake does not require you to create an account.
+
+If you choose to contact us for support, we may collect:
+
+Your email address
+Information you provide in your support request
+Automatically Collected Information
+
+The game may automatically collect certain technical information, including:
+
+Device model
+Operating system version
+Device language
+Country or region
+App version
+Gameplay statistics
+Crash reports
+Performance information
+
+This information helps us improve the game and fix bugs.
+
+Analytics
+
+We may use analytics services such as Firebase Analytics to understand:
+
+Levels completed
+Features used
+Session length
+General gameplay behavior
+
+Analytics data is aggregated and does not personally identify you.
+
+Crash Reporting
+
+We may use Firebase Crashlytics to collect crash logs and diagnostic information.
+
+This helps us identify and fix technical issues.
+
+Advertising
+
+If WordSnake displays advertisements, we may use third-party advertising providers such as Google AdMob.
+
+These providers may collect information such as:
+
+Advertising ID
+Device information
+Approximate location
+Interaction with advertisements
+
+This information may be used to provide more relevant advertising.
+
+You can manage your advertising preferences through your device settings.
+
+In-App Purchases
+
+If you purchase premium content or in-game currency, payments are processed securely by Google Play.
+
+We do not collect or store your payment information.
+
+Children's Privacy
+
+WordSnake is intended for a general audience.
+
+We do not knowingly collect personal information from children.
+
+If we become aware that personal information has been collected from a child in violation of applicable law, we will delete that information promptly.
+
+How We Use Information
+
+We use collected information to:
+
+Operate the game
+Improve gameplay
+Fix bugs
+Analyze game performance
+Process purchases
+Prevent fraud
+Respond to support requests
+Data Sharing
+
+We do not sell your personal information.
+
+We may share limited information with trusted third-party service providers that help us operate the game, including:
+
+Google Play Services
+Google Play Billing
+Firebase
+Google AdMob (if enabled)
+
+These providers process information according to their own privacy policies.
+
+Data Security
+
+We use commercially reasonable safeguards to protect information collected through the game.
+
+However, no method of electronic storage or internet transmission is completely secure.
+
+Your Rights
+
+Depending on your location, you may have rights regarding your personal information, including:
+
+Request access to your information
+Request deletion of your information
+Request correction of inaccurate information
+Object to certain processing activities
+
+To exercise these rights, please contact us using the information below.
+
+Third-Party Services
+
+WordSnake may use services provided by:
+
+Google Play Services
+Google Play Billing
+Firebase Analytics
+Firebase Crashlytics
+Google AdMob (if applicable)
+
+Please review their privacy policies for additional information regarding how they process data.
+
+Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time.
+
+Changes will be posted on this page with an updated "Last Updated" date.
+
+Continued use of WordSnake after changes become effective constitutes acceptance of the revised policy.
+
+Contact Us
+
+If you have any questions regarding this Privacy Policy, you may contact us at:
+
+Email: info@grandupperav.com
